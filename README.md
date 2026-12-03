@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Harikrishna Pillai
 - 👀 I’m interested in Networking, Programming, Cybersecurity and AIML
-- 🌱 I’m currently pursuing computer science and engineering 
+- 🌱 I’m currently working as a Service Analyst where I troubleshoot, monitor networks, services and hosts that are remotely placed across the world.
 - 📫 How to reach me email id : pillaihari2003@gmail.com...
 
 <!---
